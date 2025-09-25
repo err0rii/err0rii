@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Computer-Communication Engineering student & 3D modeling artist<br>🤝 I’m looking for help with<br>🌱 CCE FOE AU<br>💬  Gamer, Gym rat, Calculus obsessor, Electronics enthusiast, and a vibe coder<br>⚡ It's not that serious, trust me!
+I'm a Computer-Communication Engineering student & 3D modeling artist<br>🤝 I’m always there for any help<br>🌱 CCE FOE AU<br>💬  Gamer, Gym rat, Calculus obsessor, Electronics enthusiast, and a vibe coder<br>⚡ It's not that serious, trust me!
 
 
 ## 🌐 Socials:

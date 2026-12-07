@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Computer-Communication Engineering student & 3D modeling artist<br>🤝 I’m always there for any help<br>🌱 CCE FOE AU<br>💬 <br>⚡ It's not that serious, trust me!
+I'm a Computer-Communication Engineering student & 3D modeling artist<br>🤝 I’m always there for any help<br>🌱 CCE FOE AU<br>⚡ It's not that serious, trust me!
 
 
 ## 🌐 Socials:
